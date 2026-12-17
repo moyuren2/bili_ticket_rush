@@ -386,8 +386,8 @@ pub struct ScreenInfo {
     #[serde(default, deserialize_with = "deserialize_non_negative_usize")]
     pub sale_start: usize, // 开售时间
     pub sale_flag_number: usize, // 售票标志位
+        #[serde(default, deserialize_with = "deserialize_null_default")]
     pub show_date: String, // 展示信息
-}
 
 #[derive(Clone, Debug, Deserialize, Serialize)]
 #[serde(default)]
